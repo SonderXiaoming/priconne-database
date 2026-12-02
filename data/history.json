@@ -194,7 +194,7 @@
       "date": "2026-11-30",
       "filename": "master_cn_unhash_202611302102_2026-11-30.db",
       "region": "cn",
-      "sha256": "3ad9d502e9d4848bcb4b48c9d8bd5bd242a410cdcede1c63c0be623b9e0f6efb",
+      "sha256": "93196b247a529606d5b01125a45bf1f0e9da32d22f851f32e3daa33158732052",
       "tag": "database-cn-202611302102",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-cn-202611302102/master_cn_unhash_202611302102_2026-11-30.db",
       "version": "202611302102"
@@ -401,7 +401,7 @@
       "date": "2026-11-30",
       "filename": "master_jp_unhash_10071800_2026-11-30.db",
       "region": "jp",
-      "sha256": "cb79793edc5abd93d4e98406f848213f020cd35dc5fab07d6e3a8acba3fa1b17",
+      "sha256": "bb9bc5219409e4b279c717704d2a7a97f52230c5b0c12723027c830a1db35784",
       "tag": "database-jp-10071800",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-jp-10071800/master_jp_unhash_10071800_2026-11-30.db",
       "version": "10071800"
@@ -772,6 +772,16 @@
       "tag": "database-tw-620012",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-620012/master_tw_unhash_620012_2026-11-27.db",
       "version": "620012"
+    },
+    {
+      "br_url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-620014/master_tw_unhash_620014_2026-12-02.db.br",
+      "date": "2026-12-02",
+      "filename": "master_tw_unhash_620014_2026-12-02.db",
+      "region": "tw",
+      "sha256": "5c452cba1defda29b8acb7b2e3d5b0b3bf59518536cfeb16df3ffca695585277",
+      "tag": "database-tw-620014",
+      "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-620014/master_tw_unhash_620014_2026-12-02.db",
+      "version": "620014"
     }
   ],
   "format": 1,
