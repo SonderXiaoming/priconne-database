@@ -481,6 +481,16 @@
       "version": "10071920"
     },
     {
+      "br_url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-jp-10072000/master_jp_unhash_10072000_2026-12-31.db.br",
+      "date": "2026-12-31",
+      "filename": "master_jp_unhash_10072000_2026-12-31.db",
+      "region": "jp",
+      "sha256": "31b73e3825b0fe161f90fd7ca402c8fe52ea58fa12ffbe0577d1664419f1bb8b",
+      "tag": "database-jp-10072000",
+      "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-jp-10072000/master_jp_unhash_10072000_2026-12-31.db",
+      "version": "10072000"
+    },
+    {
       "date": "2026-08-06",
       "filename": "master_tw_unhash_600009_2026-08-06.db",
       "region": "tw",
