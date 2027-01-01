@@ -702,7 +702,7 @@
       "date": "2026-10-05",
       "filename": "master_tw_unhash_610016_2026-10-05.db",
       "region": "tw",
-      "sha256": "a4d64b80860874bbc787e20b6c4a82ce8a4ef3e528dc256d09b6443e53f94a81",
+      "sha256": "ca7f29435666d449afefc9ecc9da7db022fc78b85fe5bea980f6543b63ef5a67",
       "tag": "database-tw-610016",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-610016/master_tw_unhash_610016_2026-10-05.db",
       "version": "610016"
@@ -712,7 +712,7 @@
       "date": "2026-10-06",
       "filename": "master_tw_unhash_610017_2026-10-06.db",
       "region": "tw",
-      "sha256": "2f3a043739dba11e3dc43d59e2515932d764f91d8212e2733a993d25c5c5a98a",
+      "sha256": "77beaec067ff1171b458aad1a3a49ac606fb6016b1b826564cd93e172e4b796f",
       "tag": "database-tw-610017",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-610017/master_tw_unhash_610017_2026-10-06.db",
       "version": "610017"
@@ -722,7 +722,7 @@
       "date": "2026-10-07",
       "filename": "master_tw_unhash_610018_2026-10-07.db",
       "region": "tw",
-      "sha256": "508260cf98f9e8998691314d7a31eb0632a73c75dd7e63ec02d83e696842d6bb",
+      "sha256": "4ce4e63f61378f2015717026cbead0b09cf8614e339f7b5dab3dc7ffad7c5476",
       "tag": "database-tw-610018",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-610018/master_tw_unhash_610018_2026-10-07.db",
       "version": "610018"
@@ -732,7 +732,7 @@
       "date": "2026-10-12",
       "filename": "master_tw_unhash_610020_2026-10-12.db",
       "region": "tw",
-      "sha256": "1fb63817a88bba99515c47e2b85db0cd5d864f584997fb1e0cdf3a93774feb80",
+      "sha256": "d7ae41ada171912f71da0102d81b0eaa254fd5bbd8e16e05316eb9c449148672",
       "tag": "database-tw-610020",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-610020/master_tw_unhash_610020_2026-10-12.db",
       "version": "610020"
@@ -742,7 +742,7 @@
       "date": "2026-10-13",
       "filename": "master_tw_unhash_610022_2026-10-13.db",
       "region": "tw",
-      "sha256": "c04a6fd9ab6bfd619aadac60f29608c054c8ce0ce6c1ea8ba4530d3cfdd68e48",
+      "sha256": "f1f8aa8a537e1a886857fd38c5f3b74d4c387dc019a27fff0f1e36c885d78f8a",
       "tag": "database-tw-610022",
       "url": "https://github.com/SonderXiaoming/priconne-database/releases/download/database-tw-610022/master_tw_unhash_610022_2026-10-13.db",
       "version": "610022"
